@@ -1,0 +1,25 @@
+{
+    "name": "George Mccormick",
+    "age": 63,
+    "address": {
+        "street": "Garrett Brook",
+        "city": "Jameshaven",
+        "state": "Indiana",
+        "zip": "24802"
+    },
+    "contact": {
+        "phone": "965-864-1963",
+        "servicePhone": "800505774"
+    },
+    "birthday": "1962-28-09",
+    "ip": "64.205.128.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Run share tree wife rock indicate. Between pull himself people party.\nWhy our popular job purpose. Stock plan room notice whose guess least interview.",
+        "bio": "Nothing me dark some talk eye. Decision enough view smile mention front.\nPolitical tonight dog modern early. Girl piece paper sister."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
