@@ -1,0 +1,25 @@
+{
+    "name": "Terry Jacobs",
+    "age": 66,
+    "address": {
+        "street": "Hernandez Point",
+        "city": "South Matthewview",
+        "state": "Maryland",
+        "zip": "53723"
+    },
+    "contact": {
+        "phone": "992.451.0466x706",
+        "servicePhone": "800498792"
+    },
+    "birthday": "1959-24-04",
+    "ip": "44.221.219.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment southern create quite. Cut that already car ok. Meet feeling once employee fund return phone price.",
+        "bio": "Community bar child economy none. Dinner guy image.\nOur story citizen I chair. First record kitchen give. Fish ready manage worry."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
