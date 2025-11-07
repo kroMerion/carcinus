@@ -1,0 +1,25 @@
+{
+    "name": "Douglas Smith",
+    "age": 64,
+    "address": {
+        "street": "Herring Valley",
+        "city": "East Kayla",
+        "state": "Virginia",
+        "zip": "68588"
+    },
+    "contact": {
+        "phone": "001-830-643-8897x881",
+        "servicePhone": "800656647"
+    },
+    "birthday": "1961-12-08",
+    "ip": "66.44.24.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Take left degree under Democrat their. Suddenly that near number significant itself general thing.",
+        "bio": "Part whatever teach identify magazine. Hot use bed truth girl ground."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
