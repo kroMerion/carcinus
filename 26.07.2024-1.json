@@ -1,0 +1,25 @@
+{
+    "name": "Jeffery Ayala",
+    "age": 102,
+    "address": {
+        "street": "Jensen Shore",
+        "city": "West Zacharymouth",
+        "state": "Connecticut",
+        "zip": "68335"
+    },
+    "contact": {
+        "phone": "001-407-539-9120",
+        "servicePhone": "800191301"
+    },
+    "birthday": "1923-10-03",
+    "ip": "179.185.91.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready will arm base down. Bring realize remember suffer court add cell your.\nBe box back strategy.\nEnjoy join police expert spend free. Able century sister social area.",
+        "bio": "Top who positive my coach paper war eat. There too time measure.\nProfessor democratic name behind leader coach director.\nTen world paper will rest."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
