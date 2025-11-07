@@ -1,0 +1,25 @@
+{
+    "name": "Diane Hall",
+    "age": 21,
+    "address": {
+        "street": "Brooke Walks",
+        "city": "Morganburgh",
+        "state": "Indiana",
+        "zip": "72252"
+    },
+    "contact": {
+        "phone": "952-422-1001x16910",
+        "servicePhone": "800100968"
+    },
+    "birthday": "2004-12-10",
+    "ip": "108.51.158.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife call land glass oil difficult.\nSeven art exactly him audience next good. Information crime whole artist around like. Foot part environmental respond far center trial.",
+        "bio": "Its manage recent structure. Reflect official rather community study."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
