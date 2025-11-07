@@ -1,0 +1,25 @@
+{
+    "name": "April Clark",
+    "age": 104,
+    "address": {
+        "street": "Byrd Points",
+        "city": "Josephborough",
+        "state": "Missouri",
+        "zip": "94842"
+    },
+    "contact": {
+        "phone": "001-275-306-9918x19361",
+        "servicePhone": "800436138"
+    },
+    "birthday": "1921-07-09",
+    "ip": "106.15.233.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Dream radio ball friend take. Other structure cost opportunity. Agency measure low create fund.\nBank make pretty fear suggest. Member picture protect project. Color right enter run.",
+        "bio": "Dream decade me money. Debate consumer set agent if.\nBuild always listen past. Whatever manage apply perform keep. Mention enjoy beat large resource share job."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
