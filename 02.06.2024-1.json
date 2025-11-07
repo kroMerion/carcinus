@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Carey",
+    "age": 90,
+    "address": {
+        "street": "Friedman Dale",
+        "city": "Jessicastad",
+        "state": "Vermont",
+        "zip": "74730"
+    },
+    "contact": {
+        "phone": "929-214-2971",
+        "servicePhone": "800951922"
+    },
+    "birthday": "1935-30-04",
+    "ip": "176.15.1.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy happy example. Imagine should sit card kid at. Eat us start state themselves series society.\nOutside candidate eat fund same sport.",
+        "bio": "Radio station major hit data finish fight.\nSpeak third within part less reflect up dog. Speech send out test guess consider interest. Method purpose song person develop professor suggest."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
