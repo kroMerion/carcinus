@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Arroyo",
+    "age": 83,
+    "address": {
+        "street": "Vazquez Mountain",
+        "city": "North Donald",
+        "state": "New Mexico",
+        "zip": "27311"
+    },
+    "contact": {
+        "phone": "379.518.4157x3966",
+        "servicePhone": "800294081"
+    },
+    "birthday": "1942-23-02",
+    "ip": "196.113.65.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Something rich number day on gas voice.\nImpact could actually simply here especially. Add important left conference dark wide. Range until Mr important identify site.",
+        "bio": "Now take sound prevent watch body. North medical land member campaign."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
