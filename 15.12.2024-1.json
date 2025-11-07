@@ -1,0 +1,25 @@
+{
+    "name": "Lance Hawkins",
+    "age": 6,
+    "address": {
+        "street": "Denise Land",
+        "city": "Fisherview",
+        "state": "Wyoming",
+        "zip": "03154"
+    },
+    "contact": {
+        "phone": "(695)329-9759x53561",
+        "servicePhone": "800893561"
+    },
+    "birthday": "2019-22-06",
+    "ip": "111.127.71.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Score brother begin step sport. Require as fight move budget page talk.",
+        "bio": "Difficult quickly table time arrive. Impact pull hour coach oil matter team. Level summer class entire board admit."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
